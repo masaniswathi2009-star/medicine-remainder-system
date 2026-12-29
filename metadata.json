@@ -1,0 +1,6 @@
+{
+  "name": "Doseway",
+  "description": "A calm personal medicine reminder system that displays timely scheduled reminders, tracks daily doses, and manages medication inventory.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
